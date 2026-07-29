@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PingPongServer/PingPongServer.csproj" />
+  <Project Path="WindowsFormsApp10/WindowsFormsApp10.csproj" />
+</Solution>
